@@ -425,19 +425,24 @@
               </blockquote>
             </div>
           </div>
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 p-4 border-t border-[#793fff]/20">
-              <a href="images/award_certificate.jpg" target="_blank" class="block overflow-hidden rounded-lg">
-                <img src="images/award_certificate.jpg" alt="Out of the Box Prize 2026 certificate" loading="lazy" class="w-full h-24 md:h-28 object-cover hover:scale-105 transition-transform duration-300" />
+          <!-- Photo slider -->
+          <div class="relative p-4 border-t border-[#793fff]/20">
+            <div id="award-slider" class="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-3 [scrollbar-color:#793fff_#1a1a24]">
+              <a href="images/award_certificate.jpg" target="_blank" class="snap-start shrink-0 block overflow-hidden rounded-lg bg-[#1a1a24]">
+                <img src="images/award_certificate.jpg" alt="Out of the Box Prize 2026 certificate" loading="lazy" class="h-64 md:h-80 w-auto max-w-none object-contain hover:scale-[1.02] transition-transform duration-300" />
               </a>
-              <a href="images/award_ceremony.jpg" target="_blank" class="block overflow-hidden rounded-lg">
-                <img src="images/award_ceremony.jpg" alt="Sanjida holding the certificate at the award ceremony" loading="lazy" class="w-full h-24 md:h-28 object-cover object-[50%_30%] hover:scale-105 transition-transform duration-300" />
+              <a href="images/award_ceremony.jpg" target="_blank" class="snap-start shrink-0 block overflow-hidden rounded-lg bg-[#1a1a24]">
+                <img src="images/award_ceremony.jpg" alt="Sanjida holding the certificate at the award ceremony" loading="lazy" class="h-64 md:h-80 w-auto max-w-none object-contain hover:scale-[1.02] transition-transform duration-300" />
               </a>
-              <a href="images/award_team.jpg" target="_blank" class="block overflow-hidden rounded-lg">
-                <img src="images/award_team.jpg" alt="USE-IT Live team with the certificate" loading="lazy" class="w-full h-24 md:h-28 object-cover hover:scale-105 transition-transform duration-300" />
+              <a href="images/award_team.jpg" target="_blank" class="snap-start shrink-0 block overflow-hidden rounded-lg bg-[#1a1a24]">
+                <img src="images/award_team.jpg" alt="USE-IT Live team with the certificate" loading="lazy" class="h-64 md:h-80 w-auto max-w-none object-contain hover:scale-[1.02] transition-transform duration-300" />
               </a>
-              <a href="images/award_portrait.jpg" target="_blank" class="block overflow-hidden rounded-lg">
-                <img src="images/award_portrait.jpg" alt="Sanjida with the award folder in the Mirabell Gardens, Salzburg" loading="lazy" class="w-full h-24 md:h-28 object-cover object-[50%_30%] hover:scale-105 transition-transform duration-300" />
+              <a href="images/award_portrait.jpg" target="_blank" class="snap-start shrink-0 block overflow-hidden rounded-lg bg-[#1a1a24]">
+                <img src="images/award_portrait.jpg" alt="Sanjida with the award folder in the Mirabell Gardens, Salzburg" loading="lazy" class="h-64 md:h-80 w-auto max-w-none object-contain hover:scale-[1.02] transition-transform duration-300" />
               </a>
+            </div>
+            <button type="button" aria-label="Previous photo" onclick="document.getElementById('award-slider').scrollBy({left:-400,behavior:'smooth'})" class="absolute left-6 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full bg-[#793fff]/80 hover:bg-[#793fff] text-white text-2xl leading-none shadow-lg">&#8249;</button>
+            <button type="button" aria-label="Next photo" onclick="document.getElementById('award-slider').scrollBy({left:400,behavior:'smooth'})" class="absolute right-6 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full bg-[#793fff]/80 hover:bg-[#793fff] text-white text-2xl leading-none shadow-lg">&#8250;</button>
           </div>
         </div>
       </div>
